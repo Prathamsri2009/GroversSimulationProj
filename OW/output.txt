@@ -1,0 +1,147 @@
+/Users/pratham/Desktop/QiskitProject/21Bitv5.py:149: DeprecationWarning: ``qiskit.circuit.quantumcircuit.QuantumCircuit.mcx()``'s argument ``mode`` is deprecated as of Qiskit 2.1. It will be removed no earlier than 3 months after the release date. Instead, add a generic MCXGate to the circuit and specify the synthesis method via the ``hls_config`` in the transpilation. Alternatively, specific decompositions are available at https://qisk.it/mcx.
+  qc.mcx(control_qubits=search[:-1], target_qubit=search[-1],
+/Users/pratham/Desktop/QiskitProject/21Bitv5.py:167: DeprecationWarning: ``qiskit.circuit.quantumcircuit.QuantumCircuit.mcx()``'s argument ``mode`` is deprecated as of Qiskit 2.1. It will be removed no earlier than 3 months after the release date. Instead, add a generic MCXGate to the circuit and specify the synthesis method via the ``hls_config`` in the transpilation. Alternatively, specific decompositions are available at https://qisk.it/mcx.
+  qc.mcx(control_qubits=search[:-1], target_qubit=search[-1],
+/Users/pratham/Desktop/QiskitProject/21Bitv5.py:149: DeprecationWarning: ``qiskit.circuit.quantumcircuit.QuantumCircuit.mcx()``'s argument ``mode`` is deprecated as of Qiskit 2.1. It will be removed no earlier than 3 months after the release date. Instead, add a generic MCXGate to the circuit and specify the synthesis method via the ``hls_config`` in the transpilation. Alternatively, specific decompositions are available at https://qisk.it/mcx.
+  qc.mcx(control_qubits=search[:-1], target_qubit=search[-1],
+/Users/pratham/Desktop/QiskitProject/21Bitv5.py:167: DeprecationWarning: ``qiskit.circuit.quantumcircuit.QuantumCircuit.mcx()``'s argument ``mode`` is deprecated as of Qiskit 2.1. It will be removed no earlier than 3 months after the release date. Instead, add a generic MCXGate to the circuit and specify the synthesis method via the ``hls_config`` in the transpilation. Alternatively, specific decompositions are available at https://qisk.it/mcx.
+  qc.mcx(control_qubits=search[:-1], target_qubit=search[-1],
+/Users/pratham/Desktop/QiskitProject/21Bitv5.py:149: DeprecationWarning: ``qiskit.circuit.quantumcircuit.QuantumCircuit.mcx()``'s argument ``mode`` is deprecated as of Qiskit 2.1. It will be removed no earlier than 3 months after the release date. Instead, add a generic MCXGate to the circuit and specify the synthesis method via the ``hls_config`` in the transpilation. Alternatively, specific decompositions are available at https://qisk.it/mcx.
+  qc.mcx(control_qubits=search[:-1], target_qubit=search[-1],
+/Users/pratham/Desktop/QiskitProject/21Bitv5.py:167: DeprecationWarning: ``qiskit.circuit.quantumcircuit.QuantumCircuit.mcx()``'s argument ``mode`` is deprecated as of Qiskit 2.1. It will be removed no earlier than 3 months after the release date. Instead, add a generic MCXGate to the circuit and specify the synthesis method via the ``hls_config`` in the transpilation. Alternatively, specific decompositions are available at https://qisk.it/mcx.
+  qc.mcx(control_qubits=search[:-1], target_qubit=search[-1],
+/Users/pratham/Desktop/QiskitProject/21Bitv5.py:149: DeprecationWarning: ``qiskit.circuit.quantumcircuit.QuantumCircuit.mcx()``'s argument ``mode`` is deprecated as of Qiskit 2.1. It will be removed no earlier than 3 months after the release date. Instead, add a generic MCXGate to the circuit and specify the synthesis method via the ``hls_config`` in the transpilation. Alternatively, specific decompositions are available at https://qisk.it/mcx.
+  qc.mcx(control_qubits=search[:-1], target_qubit=search[-1],
+/Users/pratham/Desktop/QiskitProject/21Bitv5.py:167: DeprecationWarning: ``qiskit.circuit.quantumcircuit.QuantumCircuit.mcx()``'s argument ``mode`` is deprecated as of Qiskit 2.1. It will be removed no earlier than 3 months after the release date. Instead, add a generic MCXGate to the circuit and specify the synthesis method via the ``hls_config`` in the transpilation. Alternatively, specific decompositions are available at https://qisk.it/mcx.
+  qc.mcx(control_qubits=search[:-1], target_qubit=search[-1],
+/Users/pratham/Desktop/QiskitProject/21Bitv5.py:149: DeprecationWarning: ``qiskit.circuit.quantumcircuit.QuantumCircuit.mcx()``'s argument ``mode`` is deprecated as of Qiskit 2.1. It will be removed no earlier than 3 months after the release date. Instead, add a generic MCXGate to the circuit and specify the synthesis method via the ``hls_config`` in the transpilation. Alternatively, specific decompositions are available at https://qisk.it/mcx.
+  qc.mcx(control_qubits=search[:-1], target_qubit=search[-1],
+/Users/pratham/Desktop/QiskitProject/21Bitv5.py:167: DeprecationWarning: ``qiskit.circuit.quantumcircuit.QuantumCircuit.mcx()``'s argument ``mode`` is deprecated as of Qiskit 2.1. It will be removed no earlier than 3 months after the release date. Instead, add a generic MCXGate to the circuit and specify the synthesis method via the ``hls_config`` in the transpilation. Alternatively, specific decompositions are available at https://qisk.it/mcx.
+  qc.mcx(control_qubits=search[:-1], target_qubit=search[-1],
+/Users/pratham/Desktop/QiskitProject/21Bitv5.py:149: DeprecationWarning: ``qiskit.circuit.quantumcircuit.QuantumCircuit.mcx()``'s argument ``mode`` is deprecated as of Qiskit 2.1. It will be removed no earlier than 3 months after the release date. Instead, add a generic MCXGate to the circuit and specify the synthesis method via the ``hls_config`` in the transpilation. Alternatively, specific decompositions are available at https://qisk.it/mcx.
+  qc.mcx(control_qubits=search[:-1], target_qubit=search[-1],
+/Users/pratham/Desktop/QiskitProject/21Bitv5.py:167: DeprecationWarning: ``qiskit.circuit.quantumcircuit.QuantumCircuit.mcx()``'s argument ``mode`` is deprecated as of Qiskit 2.1. It will be removed no earlier than 3 months after the release date. Instead, add a generic MCXGate to the circuit and specify the synthesis method via the ``hls_config`` in the transpilation. Alternatively, specific decompositions are available at https://qisk.it/mcx.
+  qc.mcx(control_qubits=search[:-1], target_qubit=search[-1],
+/Users/pratham/Desktop/QiskitProject/21Bitv5.py:149: DeprecationWarning: ``qiskit.circuit.quantumcircuit.QuantumCircuit.mcx()``'s argument ``mode`` is deprecated as of Qiskit 2.1. It will be removed no earlier than 3 months after the release date. Instead, add a generic MCXGate to the circuit and specify the synthesis method via the ``hls_config`` in the transpilation. Alternatively, specific decompositions are available at https://qisk.it/mcx.
+  qc.mcx(control_qubits=search[:-1], target_qubit=search[-1],
+/Users/pratham/Desktop/QiskitProject/21Bitv5.py:167: DeprecationWarning: ``qiskit.circuit.quantumcircuit.QuantumCircuit.mcx()``'s argument ``mode`` is deprecated as of Qiskit 2.1. It will be removed no earlier than 3 months after the release date. Instead, add a generic MCXGate to the circuit and specify the synthesis method via the ``hls_config`` in the transpilation. Alternatively, specific decompositions are available at https://qisk.it/mcx.
+  qc.mcx(control_qubits=search[:-1], target_qubit=search[-1],
+/Users/pratham/Desktop/QiskitProject/21Bitv5.py:149: DeprecationWarning: ``qiskit.circuit.quantumcircuit.QuantumCircuit.mcx()``'s argument ``mode`` is deprecated as of Qiskit 2.1. It will be removed no earlier than 3 months after the release date. Instead, add a generic MCXGate to the circuit and specify the synthesis method via the ``hls_config`` in the transpilation. Alternatively, specific decompositions are available at https://qisk.it/mcx.
+  qc.mcx(control_qubits=search[:-1], target_qubit=search[-1],
+/Users/pratham/Desktop/QiskitProject/21Bitv5.py:167: DeprecationWarning: ``qiskit.circuit.quantumcircuit.QuantumCircuit.mcx()``'s argument ``mode`` is deprecated as of Qiskit 2.1. It will be removed no earlier than 3 months after the release date. Instead, add a generic MCXGate to the circuit and specify the synthesis method via the ``hls_config`` in the transpilation. Alternatively, specific decompositions are available at https://qisk.it/mcx.
+  qc.mcx(control_qubits=search[:-1], target_qubit=search[-1],
+/Users/pratham/Desktop/QiskitProject/21Bitv5.py:149: DeprecationWarning: ``qiskit.circuit.quantumcircuit.QuantumCircuit.mcx()``'s argument ``mode`` is deprecated as of Qiskit 2.1. It will be removed no earlier than 3 months after the release date. Instead, add a generic MCXGate to the circuit and specify the synthesis method via the ``hls_config`` in the transpilation. Alternatively, specific decompositions are available at https://qisk.it/mcx.
+  qc.mcx(control_qubits=search[:-1], target_qubit=search[-1],
+/Users/pratham/Desktop/QiskitProject/21Bitv5.py:167: DeprecationWarning: ``qiskit.circuit.quantumcircuit.QuantumCircuit.mcx()``'s argument ``mode`` is deprecated as of Qiskit 2.1. It will be removed no earlier than 3 months after the release date. Instead, add a generic MCXGate to the circuit and specify the synthesis method via the ``hls_config`` in the transpilation. Alternatively, specific decompositions are available at https://qisk.it/mcx.
+  qc.mcx(control_qubits=search[:-1], target_qubit=search[-1],
+/Users/pratham/Desktop/QiskitProject/21Bitv5.py:149: DeprecationWarning: ``qiskit.circuit.quantumcircuit.QuantumCircuit.mcx()``'s argument ``mode`` is deprecated as of Qiskit 2.1. It will be removed no earlier than 3 months after the release date. Instead, add a generic MCXGate to the circuit and specify the synthesis method via the ``hls_config`` in the transpilation. Alternatively, specific decompositions are available at https://qisk.it/mcx.
+  qc.mcx(control_qubits=search[:-1], target_qubit=search[-1],
+/Users/pratham/Desktop/QiskitProject/21Bitv5.py:167: DeprecationWarning: ``qiskit.circuit.quantumcircuit.QuantumCircuit.mcx()``'s argument ``mode`` is deprecated as of Qiskit 2.1. It will be removed no earlier than 3 months after the release date. Instead, add a generic MCXGate to the circuit and specify the synthesis method via the ``hls_config`` in the transpilation. Alternatively, specific decompositions are available at https://qisk.it/mcx.
+  qc.mcx(control_qubits=search[:-1], target_qubit=search[-1],
+/Users/pratham/Desktop/QiskitProject/21Bitv5.py:149: DeprecationWarning: ``qiskit.circuit.quantumcircuit.QuantumCircuit.mcx()``'s argument ``mode`` is deprecated as of Qiskit 2.1. It will be removed no earlier than 3 months after the release date. Instead, add a generic MCXGate to the circuit and specify the synthesis method via the ``hls_config`` in the transpilation. Alternatively, specific decompositions are available at https://qisk.it/mcx.
+  qc.mcx(control_qubits=search[:-1], target_qubit=search[-1],
+/Users/pratham/Desktop/QiskitProject/21Bitv5.py:167: DeprecationWarning: ``qiskit.circuit.quantumcircuit.QuantumCircuit.mcx()``'s argument ``mode`` is deprecated as of Qiskit 2.1. It will be removed no earlier than 3 months after the release date. Instead, add a generic MCXGate to the circuit and specify the synthesis method via the ``hls_config`` in the transpilation. Alternatively, specific decompositions are available at https://qisk.it/mcx.
+  qc.mcx(control_qubits=search[:-1], target_qubit=search[-1],
+/Users/pratham/Desktop/QiskitProject/21Bitv5.py:149: DeprecationWarning: ``qiskit.circuit.quantumcircuit.QuantumCircuit.mcx()``'s argument ``mode`` is deprecated as of Qiskit 2.1. It will be removed no earlier than 3 months after the release date. Instead, add a generic MCXGate to the circuit and specify the synthesis method via the ``hls_config`` in the transpilation. Alternatively, specific decompositions are available at https://qisk.it/mcx.
+  qc.mcx(control_qubits=search[:-1], target_qubit=search[-1],
+/Users/pratham/Desktop/QiskitProject/21Bitv5.py:167: DeprecationWarning: ``qiskit.circuit.quantumcircuit.QuantumCircuit.mcx()``'s argument ``mode`` is deprecated as of Qiskit 2.1. It will be removed no earlier than 3 months after the release date. Instead, add a generic MCXGate to the circuit and specify the synthesis method via the ``hls_config`` in the transpilation. Alternatively, specific decompositions are available at https://qisk.it/mcx.
+  qc.mcx(control_qubits=search[:-1], target_qubit=search[-1],
+/Users/pratham/Desktop/QiskitProject/21Bitv5.py:149: DeprecationWarning: ``qiskit.circuit.quantumcircuit.QuantumCircuit.mcx()``'s argument ``mode`` is deprecated as of Qiskit 2.1. It will be removed no earlier than 3 months after the release date. Instead, add a generic MCXGate to the circuit and specify the synthesis method via the ``hls_config`` in the transpilation. Alternatively, specific decompositions are available at https://qisk.it/mcx.
+  qc.mcx(control_qubits=search[:-1], target_qubit=search[-1],
+/Users/pratham/Desktop/QiskitProject/21Bitv5.py:167: DeprecationWarning: ``qiskit.circuit.quantumcircuit.QuantumCircuit.mcx()``'s argument ``mode`` is deprecated as of Qiskit 2.1. It will be removed no earlier than 3 months after the release date. Instead, add a generic MCXGate to the circuit and specify the synthesis method via the ``hls_config`` in the transpilation. Alternatively, specific decompositions are available at https://qisk.it/mcx.
+  qc.mcx(control_qubits=search[:-1], target_qubit=search[-1],
+🚀 21-bit Faithful SHA-1 with TRUE Chosen-Prefix Collision Demo
+   Educational toy inspired by SHAttered & SHA-mbles
+   Demonstrates: Classical CPC + Quantum Detection with Grover
+================================================================================
+
+🔬 TEST 1: Different chosen prefixes → different intermediate states
+--------------------------------------------------------------------------------
+Prefix 1: 'user_alice'
+   State: ['0x14A53A', '0x1F9CFE', '0xF6AA3', '0x9997A', '0x127497']
+   Hash:  0x1FBE8A (111111011111010001010)
+
+Prefix 2: 'user_bob__'
+   State: ['0x172FCA', '0x14FE1B', '0x192FB0', '0x3B866', '0x848B7']
+   Hash:  0x110EB0 (100010000111010110000)
+
+✓ States differ in 5/5 words → Good starting delta!
+✓ Hashes differ: True
+
+🔬 TEST 2: True Chosen-Prefix Collision (SHA-mbles style)
+--------------------------------------------------------------------------------
+   Goal: Find collision blocks δ₁ and δ₂ such that:
+        hash(prefix1 || δ₁) = hash(prefix2 || δ₂)
+        where δ₁ ≠ δ₂ (different blocks!)
+
+   🔍 Birthday Attack Search (Phase 1: Building hash table)...
+   Phase 1: Stored 256 unique hashes from 256 blocks
+   Phase 2: Searching for collision with prefix2...
+
+   No collision in single-byte space, trying 2-byte blocks...
+   Phase 1: Stored 8178 unique hashes from 2-byte blocks
+   🎯 COLLISION FOUND after 152 2-byte attempts!
+
+================================================================================
+🎯 TRUE CHOSEN-PREFIX COLLISION ACHIEVED!
+================================================================================
+
+📝 Colliding Messages:
+   Message 1: 'user_alice' + 0x08E1
+              (prefix + collision block δ₁)
+   Message 2: 'user_bob__' + 0x0097
+              (prefix + collision block δ₂)
+
+🔍 Hash Verification:
+   hash(msg1) = 0x197A32 (110010111101000110010)
+   hash(msg2) = 0x197A32 (110010111101000110010)
+   ✅ Hashes match: True
+   ✅ Blocks differ: δ₁ ≠ δ₂
+
+📊 Technical Details:
+   Final state 1: ['0x103FAC', '0x1CE714', '0x77155', '0x1238CB', '0x0EB14']
+   Final state 2: ['0x19E985', '0x191A07', '0x7CF96', '0x130A23', '0xD4C05']
+   States match: 0/5 words
+
+✅ SHA-mbles Attack Structure Demonstrated:
+   • Different chosen prefixes
+   • Different collision blocks appended
+   • Identical final hash values
+
+🔬 TEST 3: Grover's Algorithm Quantum Preimage Search
+--------------------------------------------------------------------------------
+   Demonstrates quantum speedup for finding collision blocks
+   Classical: Try all 256 bytes one-by-one
+   Quantum:   Grover finds target in ~√256 = 16 iterations
+
+🔍 Running Grover search for byte value: 8 (0x08)
+
+⚛️  Building Grover circuit to find byte value: 8
+   Optimal iterations: 13 (vs 256 classical)
+   Executing 2048 shots on quantum simulator...
+
+📊 Grover Search Results:
+   Target byte:        8 (0x08)
+   Most frequent:      8 (0x08)
+   Target probability: 98.2%
+   Search success:     ✅ YES
+
+   Top 5 measured values:
+      Byte   8 (0x08): 2012 shots ( 98.2%) ← TARGET
+      Byte 162 (0xA2):    2 shots (  0.1%)
+      Byte 173 (0xAD):    1 shots (  0.0%)
+      Byte  90 (0x5A):    1 shots (  0.0%)
+      Byte 144 (0x90):    1 shots (  0.0%)
+
+✅ Grover's Algorithm Successfully Found the Collision Block!
+   Quantum speedup: ~16x faster than classical search
+
+================================================================================
+✅ Educational Demonstration Complete!
+
+📚 Summary:
+   TEST 1: ✅ SHA-1 structure with 5 working variables
+   TEST 2: ✅ Chosen-Prefix Collision via Birthday attack
+   TEST 3: ✅ Grover's quantum search with √N speedup
+
+🎓 This 21-bit toy demonstrates real SHA-mbles attack principles!
